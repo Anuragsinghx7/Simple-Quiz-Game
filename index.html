@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>QUIZ_GAME</title>
+  </head>
+  <body>
+    <div class="container">
+      <!-- /*START SCREEN*/ -->
+
+      <div class="screen active" id="start-screen">
+        <h1>QUIZ GAME</h1>
+        <p>Test your knowledge with this fun questions</p>
+        <button id="start-button">START QUIZ</button>
+      </div>
+      <!-- /*QUESTION_SCREEN*/ -->
+
+      <div class="screen" id="quiz-screen">
+        <div class="quiz-header">
+          <h2 id="question-text">This is Your Question</h2>
+          <div class="quiz-info">
+            <p>
+              Question <span id="current-question">1</span> of
+              <span id="total-questions">5</span>
+            </p>
+            <p>score: <span id="score">0</span></p>
+          </div>
+          <div class="answer-section" id="answer-section"></div>
+        </div>
+        <div class="progress-bar">
+          <div class="progress" id="progress"></div>
+        </div>
+      </div>
+      <!-- /*RESULT SCREEN*/ -->
+
+      <div class="screen" id="result-screen">
+        <h1>QUIZ RESULT</h1>
+        <div class="result-info" id="result-info">
+          <p>
+            Your Total Score is <span id="final-score">0</span> out of
+            <span id="max-score">5</span>
+          </p>
+          <p id="result-message">GOOD JOB</p>
+        </div>
+        <button id="restart-button">RESTART QUIZ</button>
+      </div>
+    </div>
+  </body>
+</html>
